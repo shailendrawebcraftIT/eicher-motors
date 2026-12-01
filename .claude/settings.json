@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 backend/app/services/compare_features.py)",
+      "Bash(docker exec:*)",
+      "Bash(curl -s -X POST http://localhost:8006/api/compare -H \"Content-Type: application/json\" -d \"{\"\"v1\"\":{\"\"holes\"\":[{\"\"diameter\"\":22.5,\"\"count\"\":10,\"\"pcd\"\":335,\"\"tolerance\"\":\"\"+0.2/0\"\",\"\"thread\"\":null}],\"\"threads\"\":[{\"\"type\"\":\"\"M8x1.25\"\",\"\"count\"\":8}],\"\"key_dimensions\"\":[{\"\"feature\"\":\"\"outer_diameter\"\",\"\"value\"\":380,\"\"type\"\":\"\"diameter\"\",\"\"tolerance\"\":\"\"0/-0.5\"\"}]},\"\"v2\"\":{\"\"holes\"\":[{\"\"diameter\"\":22.5,\"\"count\"\":8,\"\"pcd\"\":335,\"\"tolerance\"\":\"\"+0.1/0\"\",\"\"thread\"\":null}],\"\"threads\"\":[{\"\"type\"\":\"\"M8x1.25\"\",\"\"count\"\":8}],\"\"key_dimensions\"\":[{\"\"feature\"\":\"\"outer_diameter\"\",\"\"value\"\":380,\"\"type\"\":\"\"diameter\"\",\"\"tolerance\"\":\"\"0/-0.3\"\"}]}}\")",
+      "Bash(python -c \"import ast; compile\\(open\\(''backend/app/routes/maps.py''\\).read\\(\\), ''maps.py'', ''exec''\\); print\\(''Python syntax OK''\\)\")",
+      "Bash(ls \"d:/Projects/Eicher-Motors-main/docker-compose\"*.yml \"d:/Projects/Eicher-Motors-main/docker-compose\"*.yaml \"d:/Projects/Eicher-Motors-main/compose\"*.yml \"d:/Projects/Eicher-Motors-main/compose\"*.yaml)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec eicher_backend python /workspace/extract_pdf_text.py /workspace/backend/CAD_drwaings/Master.pdf)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec eicher_backend python -c \":*)",
+      "Bash(docker restart:*)",
+      "Bash(docker compose run --rm backend python -c \":*)",
+      "Bash(docker compose:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(echo \"EXISTS:$?\")",
+      "Bash(python -c \"import fitz; print\\('PyMuPDF available'\\)\")",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec eicher_backend python /workspace/backend/debug_features.py)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec eicher_backend python /workspace/backend/debug_compare.py)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec eicher_backend python /workspace/backend/debug_revisions.py)",
+      "Bash(curl -s -X POST http://localhost:8006/api/maps/section-compare -F master=@CAD_drwaings/Master.pdf -F candidate=@CAD_drwaings/user_modified.pdf -o /tmp/section_compare_result.json)",
+      "Bash(python -c ':*)",
+      "Read(//tmp/**)",
+      "Bash(MSYS_NO_PATHCONV=1 docker exec eicher_backend python /workspace/backend/debug_rotated.py)",
+      "Bash(du -sh backend/*)",
+      "Bash(du -sh frontend/*)",
+      "Bash(xargs -I{} du -b \"{}\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}

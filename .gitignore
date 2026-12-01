@@ -1,0 +1,67 @@
+# ── Dependencies ──────────────────────────────────────────
+node_modules/
+.pnp/
+.pnp.js
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Build output ──────────────────────────────────────────
+dist/
+build/
+*.tgz
+frontend/dist/
+
+# ── Runtime / user data (NEVER COMMIT) ────────────────────
+# These directories collect uploads and generated artifacts
+# during testing. Each PDF is ~20 MB and they accumulate fast.
+backend/uploads/
+backend/static/
+backend/static/diffs/
+backend/static/section_compare/
+backend/_compare_result.json
+
+# ── Generated test / debug output ─────────────────────────
+pipeline_output.json
+test_output_repro/
+regions/
+backend/debug_*.py
+backend/test_symbols.py
+
+# ── Stray PDFs / large binaries that shouldn't be in git ──
+frontend/Drawing-candidate-original-file-V1*.pdf
+*.bak
+
+# ── IDE / OS ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Environment ───────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# ── Logs ──────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

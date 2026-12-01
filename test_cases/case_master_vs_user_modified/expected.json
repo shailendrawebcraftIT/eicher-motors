@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "total_changes": 5,
+    "critical": 0,
+    "major": 4,
+    "minor": 1
+  },
+  "changes": [
+    {
+      "feature": "dimension",
+      "description": "'bearing_bore' value changed from 130.0 to 140.0",
+      "change_type": "modified",
+      "severity": "major"
+    },
+    {
+      "feature": "tolerance",
+      "description": "'bearing_bore_limit' tolerance changed from '-0.098/-0.149' to '-0.2/-0.4'",
+      "change_type": "modified",
+      "severity": "major"
+    },
+    {
+      "feature": "tolerance",
+      "description": "'brake_drum_bore' tolerance changed from '0/-0.2' to '0/-0.1'",
+      "change_type": "modified",
+      "severity": "major"
+    },
+    {
+      "feature": "dimension",
+      "description": "'gd_concentricity_155' value changed from 0.35 to 1.0",
+      "change_type": "modified",
+      "severity": "major"
+    },
+    {
+      "feature": "dimension",
+      "description": "'gd_concentricity_304' value changed from 0.08 to 0.5",
+      "change_type": "modified",
+      "severity": "minor"
+    }
+  ]
+}

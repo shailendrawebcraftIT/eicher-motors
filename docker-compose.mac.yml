@@ -1,0 +1,46 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: eicher_mongodb_mac
+    restart: unless-stopped
+    ports:
+      - '27018:27017'
+    volumes:
+      - mongo_data_mac:/data/db
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.mac
+    container_name: eicher_backend_mac
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - ./backend/app:/app/app
+      - ./backend/static:/app/static
+      - ./:/workspace
+    ports:
+      - '8006:8000'
+    depends_on:
+      - mongodb
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.mac
+    container_name: eicher_frontend_mac
+    restart: unless-stopped
+    environment:
+      - VITE_API_URL=/api
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - '5173:5173'
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data_mac:

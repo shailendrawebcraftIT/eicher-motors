@@ -1,0 +1,10 @@
+# REQUIRED: Python 3.10 or 3.11 (PaddlePaddle does not support 3.14)
+pdf2image==1.17.0
+opencv-python-headless
+numpy<2.0.0
+pillow
+paddleocr
+paddlepaddle
+deepdiff
+sentence-transformers
+# Note: For pdf2image, Poppler must be installed on your system.

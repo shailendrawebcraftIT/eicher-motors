@@ -1,0 +1,25 @@
+{
+  "holes": [
+    {"diameter": 22.5,      "count": 10, "pcd": 335.0, "tolerance": "+0.2/0", "thread": null},
+    {"diameter": "unknown", "count": 8,  "pcd": 130.0, "tolerance": null,     "thread": "M8x1.25"}
+  ],
+  "threads": [{"type": "M8x1.25", "count": 8}],
+  "key_dimensions": [
+    {"feature": "outer_diameter",       "value": 380.0, "tolerance": "0/-0.5"},
+    {"feature": "brake_drum_bore",      "value": 304.6, "tolerance": "0/-0.1"},
+    {"feature": "major_bore",           "value": 281.0, "tolerance": "h8"},
+    {"feature": "major_bore_limit",     "value": 280.8, "tolerance": "0/-0.2"},
+    {"feature": "bearing_seat",         "value": 155.0, "tolerance": "+0.14/+0.10"},
+    {"feature": "bearing_bore",         "value": 140.0, "tolerance": "H8"},
+    {"feature": "bearing_bore_limit",   "value": 130.0, "tolerance": "-0.2/-0.4"},
+    {"feature": "overall_length",       "value": 193.0, "tolerance": null},
+    {"feature": "flange_width",         "value": 66.4,  "tolerance": "+-0.05"},
+    {"feature": "step_length",          "value": 56.0,  "tolerance": "+-0.15"},
+    {"feature": "hub_length",           "value": 40.5,  "tolerance": "+-0.15"},
+    {"feature": "shoulder_depth",       "value": 37.0,  "tolerance": "0/-0.5"},
+    {"feature": "bearing_length",       "value": 140.0, "tolerance": "+0.5/0"},
+    {"feature": "gd_concentricity_155", "value": 1.0,   "tolerance": "P-Q"},
+    {"feature": "gd_concentricity_281", "value": 0.08,  "tolerance": "P-Q"},
+    {"feature": "gd_concentricity_304", "value": 0.5,   "tolerance": "P-Q"}
+  ]
+}

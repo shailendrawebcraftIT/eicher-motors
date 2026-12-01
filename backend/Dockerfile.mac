@@ -1,0 +1,31 @@
+FROM python:3.11-bookworm
+
+WORKDIR /app
+ENV OPENCV_IO_MAX_IMAGE_PIXELS=1000000000
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    poppler-utils \
+    libgl1 \
+    libglib2.0-0 \
+    libgomp1 \
+    build-essential \
+    python3-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+
+# Install dependencies, ensuring we have enough memory/timeout for heavy ML packages
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
+
+COPY app ./app
+
+# Ensure static and uploads directories exist
+RUN mkdir -p static uploads && chmod 777 static uploads
+
+EXPOSE 8000
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
+
+
+docker compose -f docker-compose.mac.yml up --build -d
